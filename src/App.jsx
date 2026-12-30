@@ -18,6 +18,7 @@ import AboutSection from './sections/AboutSection.jsx';
 import SkillsSection from './sections/SkillsSection.jsx';
 import ProjectsSection from './sections/ProjectsSection.jsx';
 import ExperienceSection from './sections/ExperienceSection.jsx';
+import BrochureSection from './sections/BrochureSection.jsx';
 import HobbiesSection from './sections/HobbiesSection.jsx';
 import ContactSection from './sections/ContactSection.jsx';
 import ParticleTextSection from './components/ParticleTextSection.jsx';
@@ -56,6 +57,7 @@ export default function App() {
           <SkillsSection />
           <ProjectsSection />
           <ExperienceSection />
+          <BrochureSection />
           <HobbiesSection />
           <ContactSection />
           <ParticleTextSection />

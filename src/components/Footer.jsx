@@ -37,6 +37,7 @@ export default function Footer() {
               <a href="#skills">Skills</a>
               <a href="#projects">Projects</a>
               <a href="#experience">Experience</a>
+              <a href="#brochure">Brochure</a>
               <a href="#hobbies">Hobbies</a>
               <a href="#contact">Contact</a>
             </div>

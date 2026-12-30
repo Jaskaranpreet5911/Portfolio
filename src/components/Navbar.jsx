@@ -10,6 +10,7 @@ import {
   Code2,
   Laptop,
   Briefcase,
+  FileText,
   Send
 } from 'lucide-react';
 import { usePortfolio } from '../context/PortfolioContext.jsx';
@@ -20,6 +21,7 @@ const NAV_ITEMS = [
   { label: 'SKILLS', short: 'Skills', href: '#skills', id: 'skills', icon: Code2 },
   { label: 'PROJECTS', short: 'Projects', href: '#projects', id: 'projects', icon: Laptop },
   { label: 'EXPERIENCE', short: 'Career', href: '#experience', id: 'experience', icon: Briefcase },
+  { label: 'BROCHURE', short: 'Brochure', href: '#brochure', id: 'brochure', icon: FileText },
   { label: 'CONTACT', short: 'Contact', href: '#contact', id: 'contact', icon: Send }
 ];
 
