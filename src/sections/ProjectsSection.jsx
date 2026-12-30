@@ -129,34 +129,19 @@ export default function ProjectsSection() {
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.55, delay: Math.min(idx * 0.07, 0.35) }}
               onClick={() => setActiveProject(idx)}
-              style={{ '--project-accent': project.accentColor, cursor: 'pointer' }}
+              style={{
+                '--project-accent': project.accentColor,
+                cursor: 'pointer',
+                position: 'relative',
+                overflow: 'hidden'
+              }}
             >
-              <div className="project-top-meta">
-                <span className="project-index">/{project.number}</span>
-                <span className="project-badge" style={{ borderColor: project.accentColor }}>
-                  <i style={{ background: project.accentColor }} />
-                  {project.badge}
-                </span>
-              </div>
-
+              {/* Full-bleed video thumbnail background with readable dark overlay */}
               {project.thumbnailUrl && (
-                <div
-                  style={{
-                    position: 'relative',
-                    width: '100%',
-                    paddingTop: '56.25%',
-                    borderRadius: '14px',
-                    overflow: 'hidden',
-                    marginBottom: '16px',
-                    background: '#111',
-                    border: isSelected
-                      ? '1px solid rgba(239, 68, 68, 0.7)'
-                      : '1px solid rgba(255, 255, 255, 0.08)'
-                  }}
-                >
+                <>
                   <img
                     src={project.thumbnailUrl}
-                    alt={`${project.title} thumbnail`}
+                    alt={`${project.title} background thumbnail`}
                     loading="lazy"
                     referrerPolicy="no-referrer"
                     style={{
@@ -164,40 +149,38 @@ export default function ProjectsSection() {
                       inset: 0,
                       width: '100%',
                       height: '100%',
-                      objectFit: 'cover'
+                      objectFit: 'cover',
+                      opacity: isSelected ? 0.55 : 0.38,
+                      filter: 'brightness(0.75) saturate(1.05)',
+                      transform: isSelected ? 'scale(1.04)' : 'scale(1)',
+                      transition: 'transform 0.5s ease, opacity 0.4s ease',
+                      pointerEvents: 'none',
+                      zIndex: 0
                     }}
                   />
                   <div
+                    aria-hidden="true"
                     style={{
                       position: 'absolute',
                       inset: 0,
-                      background: 'linear-gradient(180deg, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.45) 100%)',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center'
+                      background:
+                        'linear-gradient(180deg, rgba(10,10,12,0.72) 0%, rgba(10,10,12,0.82) 55%, rgba(10,10,12,0.94) 100%)',
+                      pointerEvents: 'none',
+                      zIndex: 1
                     }}
-                  >
-                    <span
-                      style={{
-                        width: '48px',
-                        height: '48px',
-                        borderRadius: '50%',
-                        background: isSelected ? '#dc2626' : 'rgba(17,17,17,0.78)',
-                        border: '2px solid rgba(255,255,255,0.85)',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        color: '#fff',
-                        boxShadow: '0 8px 24px rgba(0,0,0,0.45)'
-                      }}
-                    >
-                      <Play size={18} fill="#fff" style={{ marginLeft: '2px' }} />
-                    </span>
-                  </div>
-                </div>
+                  />
+                </>
               )}
 
-              <div className="project-body">
+              <div className="project-top-meta" style={{ position: 'relative', zIndex: 2 }}>
+                <span className="project-index">/{project.number}</span>
+                <span className="project-badge" style={{ borderColor: project.accentColor }}>
+                  <i style={{ background: project.accentColor }} />
+                  {project.badge}
+                </span>
+              </div>
+
+              <div className="project-body" style={{ position: 'relative', zIndex: 2 }}>
                 <span className="project-category">{project.category}</span>
                 <h3 className="project-heading">{project.title}</h3>
                 <p className="project-desc">{project.description}</p>
@@ -225,7 +208,7 @@ export default function ProjectsSection() {
                 </div>
               </div>
 
-              <div className="project-actions">
+              <div className="project-actions" style={{ position: 'relative', zIndex: 2 }}>
                 <button
                   type="button"
                   className="project-btn primary-btn"
