@@ -5,7 +5,7 @@ const PortfolioContext = createContext(null);
 
 const STORAGE_KEY = 'jaskaranpreet_portfolio_cms_data_v1';
 const AUTH_KEY = 'milan_portfolio_admin_auth';
-const THEME_KEY = 'milan_portfolio_theme_v2';
+const THEME_KEY = 'jaskaranpreet_portfolio_theme_v1';
 
 export function mergeWithDefaults(parsed = {}) {
   return {
@@ -90,7 +90,7 @@ export function PortfolioProvider({ children }) {
     } catch (e) {
       // ignore storage errors
     }
-    return 'light';
+    return 'dark';
   });
 
   useEffect(() => {
