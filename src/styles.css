@@ -5734,3 +5734,121 @@ canvas {
   align-items: center !important;
   gap: 6px !important;
 }
+
+/* =====================================================================
+   ADMIN CONTROL PANEL FIX & MOBILE/DESKTOP OPTIMIZATION
+   ===================================================================== */
+.admin-modal-card {
+  display: flex !important;
+  flex-direction: column !important;
+  max-height: 92vh !important;
+  overflow: hidden !important;
+}
+
+.admin-header {
+  flex-shrink: 0 !important;
+  gap: 16px !important;
+  flex-wrap: wrap !important;
+}
+
+.admin-header-actions {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  flex-wrap: wrap !important;
+}
+
+.admin-btn,
+.admin-btn.save-btn,
+.admin-btn.export-btn,
+.admin-btn.reset-btn,
+.admin-btn.lock-btn {
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  height: 38px !important;
+  padding: 0 15px !important;
+  line-height: 1 !important;
+}
+
+.admin-body {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+}
+
+.admin-tabs-nav {
+  flex-shrink: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 54px !important;
+  padding: 10px 20px 12px !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scrollbar-width: thin !important;
+  scrollbar-color: rgba(220, 38, 38, 0.55) transparent !important;
+}
+
+.admin-tabs-nav::-webkit-scrollbar {
+  height: 4px !important;
+}
+
+.admin-tabs-nav::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+.admin-tabs-nav::-webkit-scrollbar-thumb {
+  background: rgba(220, 38, 38, 0.55) !important;
+  border-radius: 999px !important;
+}
+
+.admin-tab-item {
+  flex-shrink: 0 !important;
+  white-space: nowrap !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  padding: 8px 14px !important;
+  line-height: 1.2 !important;
+}
+
+.admin-tab-panel {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  overflow-y: auto !important;
+  padding: 18px 20px 24px !important;
+}
+
+@media (max-width: 768px) {
+  .admin-overlay {
+    padding: 8px !important;
+  }
+  .admin-modal-card {
+    width: 100% !important;
+    max-height: 96vh !important;
+    border-radius: 16px !important;
+  }
+  .admin-header {
+    padding: 14px 16px !important;
+  }
+  .admin-header-actions {
+    width: 100% !important;
+    justify-content: flex-start !important;
+  }
+  .admin-form-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .admin-tabs-nav {
+    padding: 8px 14px 10px !important;
+    min-height: 50px !important;
+  }
+  .admin-tab-panel {
+    padding: 14px !important;
+  }
+}
