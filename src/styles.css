@@ -5570,9 +5570,101 @@ a {
     height: 68px !important;
   }
   .sketch-signature-area {
-    padding-left: 56px !important;
+    padding-left: 0 !important;
   }
   .about-metrics-row {
     grid-template-columns: 1fr !important;
+  }
+}
+
+/* =====================================================================
+   GLOBAL MOBILE & TABLET OPTIMIZATIONS (Jaskaranpreet Singh Portfolio)
+   ===================================================================== */
+html,
+body,
+#root,
+.app-shell {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img,
+video,
+iframe,
+canvas {
+  max-width: 100%;
+}
+
+@media (max-width: 1120px) {
+  .brand-name {
+    font-size: 0.82rem !important;
+    letter-spacing: 0.8px !important;
+  }
+  .desktop-nav {
+    gap: 2px !important;
+    padding: 4px 6px !important;
+  }
+  .nav-link-item {
+    padding: 7px 10px !important;
+    font-size: 0.7rem !important;
+  }
+}
+
+@media (max-width: 960px) {
+  .hero-main-name {
+    font-size: clamp(2rem, 6.2vw, 3.6rem) !important;
+    letter-spacing: -1px !important;
+  }
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-content {
+    padding-top: 90px !important;
+    padding-bottom: 60px !important;
+  }
+  .hero-main-name {
+    font-size: clamp(1.75rem, 8.8vw, 2.6rem) !important;
+    line-height: 0.98 !important;
+    letter-spacing: -0.5px !important;
+    word-break: break-word;
+  }
+  .hero-actions-row {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+  }
+  .hero-actions-row .button {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+  .projects-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+  .cinematic-project-card {
+    padding: 20px !important;
+  }
+  .section-shell {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+  .sketch-signature-area {
+    top: 96% !important;
+    left: 10% !important;
+  }
+  .sketch-signature-name {
+    font-size: 1.25rem !important;
+  }
+  .sketch-arrow-svg {
+    width: 34px !important;
+    height: 34px !important;
   }
 }
