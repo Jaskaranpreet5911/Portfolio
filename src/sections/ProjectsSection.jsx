@@ -240,6 +240,31 @@ export default function ProjectsSection() {
           );
         })}
       </div>
+      {/* View Full My Work / Projects Folder CTA */}
+      <div
+        style={{
+          marginTop: '2.5rem',
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          gap: '12px',
+          textAlign: 'center'
+        }}
+      >
+        <p style={{ color: '#9ca3af', fontSize: '0.9rem', margin: 0 }}>
+          Want to explore every video, poster, and edit in my full portfolio?
+        </p>
+        <a
+          href="https://drive.google.com/drive/u/2/folders/1GNEmKMPwUgUFFhRM52SAnBSA_GKx7eWk"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="button button-primary"
+          style={{ gap: '8px' }}
+        >
+          <span>MY WORK / ALL PROJECTS</span>
+          <ArrowUpRight size={17} />
+        </a>
+      </div>
     </section>
   );
 }
