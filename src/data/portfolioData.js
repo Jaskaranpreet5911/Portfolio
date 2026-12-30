@@ -312,7 +312,7 @@ export const portfolioData = {
     yearText: '2026',
     nameText: 'JASKARANPREET SINGH',
     imageUrl: '/jaskaranpreet-sticker-cutout.png',
-    speedSeconds: 10,
+    speedSeconds: 18,
     direction: 'ltr'
   },
 

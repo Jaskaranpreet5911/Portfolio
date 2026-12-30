@@ -3897,7 +3897,7 @@ html.theme-instant-switch *::after {
 .editorial-marquee-track {
   display: flex;
   width: max-content;
-  animation: editorialTextGlide 10s linear infinite;
+  animation: editorialTextGlide 18s linear infinite;
   will-change: transform;
 }
 
