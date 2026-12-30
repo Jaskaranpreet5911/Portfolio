@@ -108,7 +108,7 @@ export default function ContactSection() {
               </div>
               <div className="status-text">
                 <strong>{profile.status}</strong>
-                <span>Open for select full-stack, AI, and creative contracts</span>
+                <span>Open for Social Media Management and creative contracts</span>
               </div>
             </div>
 
