@@ -5719,3 +5719,18 @@ canvas {
     height: 34px !important;
   }
 }
+
+/* Horizontal Sitemap & Connect links on both Desktop & Mobile */
+.footer-nav-links,
+.footer-social-links {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 14px 20px !important;
+}
+.footer-social-links a {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
