@@ -5646,11 +5646,38 @@ canvas {
     justify-content: center !important;
   }
   .projects-grid {
-    grid-template-columns: 1fr !important;
-    gap: 16px !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
   }
   .cinematic-project-card {
-    padding: 20px !important;
+    padding: 12px !important;
+    border-radius: 14px !important;
+  }
+  .cinematic-project-card .project-heading {
+    font-size: 0.92rem !important;
+    line-height: 1.2 !important;
+    margin-bottom: 4px !important;
+  }
+  .cinematic-project-card .project-desc,
+  .cinematic-project-card .project-features-list,
+  .cinematic-project-card .project-tech-tags {
+    display: none !important;
+  }
+  .cinematic-project-card .project-category {
+    font-size: 0.62rem !important;
+    margin-bottom: 4px !important;
+  }
+  .cinematic-project-card .project-actions {
+    gap: 6px !important;
+    margin-top: 8px !important;
+  }
+  .cinematic-project-card .project-btn.primary-btn {
+    padding: 6px 8px !important;
+    font-size: 0.62rem !important;
+  }
+  .cinematic-project-card .project-btn.icon-btn {
+    width: 30px !important;
+    height: 30px !important;
   }
   .section-shell {
     padding-left: 16px !important;
