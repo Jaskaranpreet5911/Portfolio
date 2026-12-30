@@ -139,6 +139,64 @@ export default function ProjectsSection() {
                 </span>
               </div>
 
+              {project.thumbnailUrl && (
+                <div
+                  style={{
+                    position: 'relative',
+                    width: '100%',
+                    paddingTop: '56.25%',
+                    borderRadius: '14px',
+                    overflow: 'hidden',
+                    marginBottom: '16px',
+                    background: '#111',
+                    border: isSelected
+                      ? '1px solid rgba(239, 68, 68, 0.7)'
+                      : '1px solid rgba(255, 255, 255, 0.08)'
+                  }}
+                >
+                  <img
+                    src={project.thumbnailUrl}
+                    alt={`${project.title} thumbnail`}
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    style={{
+                      position: 'absolute',
+                      inset: 0,
+                      width: '100%',
+                      height: '100%',
+                      objectFit: 'cover'
+                    }}
+                  />
+                  <div
+                    style={{
+                      position: 'absolute',
+                      inset: 0,
+                      background: 'linear-gradient(180deg, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.45) 100%)',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center'
+                    }}
+                  >
+                    <span
+                      style={{
+                        width: '48px',
+                        height: '48px',
+                        borderRadius: '50%',
+                        background: isSelected ? '#dc2626' : 'rgba(17,17,17,0.78)',
+                        border: '2px solid rgba(255,255,255,0.85)',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        color: '#fff',
+                        boxShadow: '0 8px 24px rgba(0,0,0,0.45)'
+                      }}
+                    >
+                      <Play size={18} fill="#fff" style={{ marginLeft: '2px' }} />
+                    </span>
+                  </div>
+                </div>
+              )}
+
               <div className="project-body">
                 <span className="project-category">{project.category}</span>
                 <h3 className="project-heading">{project.title}</h3>
