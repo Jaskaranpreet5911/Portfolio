@@ -4,7 +4,7 @@ import { portfolioData as defaultData } from '../data/portfolioData.js';
 const PortfolioContext = createContext(null);
 
 const STORAGE_KEY = 'jaskaranpreet_portfolio_cms_data_v1';
-const AUTH_KEY = 'milan_portfolio_admin_auth';
+const AUTH_KEY = 'jaskaranpreet_portfolio_admin_auth';
 const THEME_KEY = 'jaskaranpreet_portfolio_theme_v1';
 
 export function mergeWithDefaults(parsed = {}) {
@@ -142,7 +142,7 @@ export function PortfolioProvider({ children }) {
   };
 
   const loginAdmin = (password) => {
-    if (password === 'milan2026' || password === 'admin123') {
+    if (password === 'jass@editz5911') {
       setIsAuthenticated(true);
       localStorage.setItem(AUTH_KEY, 'true');
       return true;

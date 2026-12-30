@@ -425,7 +425,7 @@ export default function AdminModal() {
               <input
                 type="password"
                 autoFocus
-                placeholder="Enter passcode (default: milan2026)"
+                placeholder="Enter passcode"
                 value={passwordInput}
                 onChange={(e) => {
                   setPasswordInput(e.target.value);
@@ -438,7 +438,7 @@ export default function AdminModal() {
             </div>
             {authError && (
               <span className="auth-err-msg">
-                Incorrect passcode. Try <code>milan2026</code>
+                Incorrect passcode. Please try again.
               </span>
             )}
           </form>
