@@ -63,7 +63,7 @@ export default function ProjectsSection() {
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
               <Film size={16} color="#ef4444" />
               <span style={{ fontWeight: 700, color: '#fff', letterSpacing: '0.5px' }}>
-                {current.number} / {current.title}
+                {current.title}
               </span>
               <span
                 style={{
@@ -172,8 +172,7 @@ export default function ProjectsSection() {
                 </>
               )}
 
-              <div className="project-top-meta" style={{ position: 'relative', zIndex: 2 }}>
-                <span className="project-index">/{project.number}</span>
+              <div className="project-top-meta" style={{ position: 'relative', zIndex: 2, justifyContent: 'flex-end' }}>
                 <span className="project-badge" style={{ borderColor: project.accentColor }}>
                   <i style={{ background: project.accentColor }} />
                   {project.badge}
