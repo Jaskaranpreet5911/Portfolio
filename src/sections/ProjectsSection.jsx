@@ -44,7 +44,7 @@ export default function ProjectsSection() {
             marginBottom: '2.5rem',
             borderRadius: '20px',
             overflow: 'hidden',
-            border: '1px solid rgba(220, 38, 38, 0.35)',
+            border: '1px solid rgba(255, 113, 56, 0.35)',
             background: '#0b0b0d',
             boxShadow: '0 24px 60px rgba(0, 0, 0, 0.35)'
           }}
@@ -61,7 +61,7 @@ export default function ProjectsSection() {
             }}
           >
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-              <Film size={16} color="#ef4444" />
+              <Film size={16} color="#FF7138" />
               <span style={{ fontWeight: 700, color: '#fff', letterSpacing: '0.5px' }}>
                 {current.title}
               </span>
@@ -70,8 +70,8 @@ export default function ProjectsSection() {
                   fontSize: '0.72rem',
                   padding: '2px 10px',
                   borderRadius: '999px',
-                  border: '1px solid rgba(239,68,68,0.5)',
-                  color: '#ef4444',
+                  border: '1px solid rgba(255, 113, 56,0.5)',
+                  color: '#FF7138',
                   textTransform: 'uppercase',
                   letterSpacing: '1px'
                 }}
