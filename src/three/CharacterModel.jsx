@@ -76,7 +76,7 @@ export default function CharacterModel({ mousePosition, isLight = false }) {
         <mesh ref={haloRef} position={[0, 0.08, -0.18]}>
           <circleGeometry args={[1.05, 64]} />
           <meshBasicMaterial
-            color="#FF7138"
+            color="#397BFF"
             transparent
             opacity={isLight ? (isMobile ? 0.08 : 0.1) : (isMobile ? 0.12 : 0.18)}
             depthWrite={false}
@@ -87,7 +87,7 @@ export default function CharacterModel({ mousePosition, isLight = false }) {
         <mesh position={[0, 0.08, -0.16]}>
           <ringGeometry args={[1.04, 1.056, 80]} />
           <meshBasicMaterial
-            color={isLight ? '#0a0a0a' : '#FF7138'}
+            color={isLight ? '#0a0a0a' : '#397BFF'}
             transparent
             opacity={isLight ? 0.2 : 0.42}
             depthWrite={false}
@@ -111,7 +111,7 @@ export default function CharacterModel({ mousePosition, isLight = false }) {
         <mesh position={[0, -height / 2 + 0.16, 0.03]}>
           <planeGeometry args={[width * 1.15, 0.44]} />
           <meshBasicMaterial
-            color={isLight ? '#efefef' : '#111111'}
+            color={isLight ? '#efefef' : '#080D18'}
             alphaMap={fadeTexture}
             transparent
             opacity={1}

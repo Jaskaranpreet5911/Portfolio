@@ -102,7 +102,7 @@ export function PortfolioProvider({ children }) {
     }
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) {
-      metaTheme.setAttribute('content', theme === 'light' ? '#efefef' : '#111111');
+      metaTheme.setAttribute('content', theme === 'light' ? '#efefef' : '#080D18');
     }
   }, [theme]);
 
